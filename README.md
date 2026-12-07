@@ -60,7 +60,6 @@ Step 7: Finalize and Export
 
 
 # Output
-```
 
 
 # EXPERIMENT: COMPARING THE BEHAVIOUR OF DIFFERENT GENERATIVE AI MODELS USING IDENTICAL PROMPTS
@@ -344,7 +343,7 @@ Attach the following evidence to demonstrate that the experiment was conducted:
 
 **Note:** The final results, scores and observations should be supported by the actual experimental outputs.
 
-```
+
 
 ## Result
 
