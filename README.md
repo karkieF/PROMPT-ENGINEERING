@@ -60,384 +60,291 @@ Step 7: Finalize and Export
 
 
 # Output
+```
 
-# Comparing the Behaviour of Different Generative AI Models Using Identical Prompts
+
+# EXPERIMENT: COMPARING THE BEHAVIOUR OF DIFFERENT GENERATIVE AI MODELS USING IDENTICAL PROMPTS
 
 **Name:** Karkie F
-**Register No.:** 212225040172
-**Tools compared:** ChatGPT and Claude
+**Register Number:** 212225040172
+**Department:** Computer Science and Engineering
+**AI Tools Selected:** ChatGPT and Claude (Claude Sonnet 5.5)
 
 ---
 
-## 1. Objective
+## 1. Aim
 
-The objective of this experiment is to compare how ChatGPT and Claude respond to the same five prompts about Generative AI. The responses are evaluated using accuracy, creativity, hallucination risk, reasoning, speed and engineering usefulness.
+To compare the behaviour of two Generative AI tools, ChatGPT and Claude, by providing identical prompts related to Generative AI and evaluating their responses based on accuracy, creativity, hallucination reliability, reasoning and engineering usefulness.
 
-The five prompts cover foundational concepts, transformer architectures, applications, scaling in Large Language Models (LLMs), and the process of building an LLM.
+## 2. Objectives
 
-### 1.1 Prompts Used
+1. To understand the foundational concepts and architectures of Generative AI.
+2. To examine how different AI tools respond to identical technical prompts.
+3. To evaluate the accuracy, creativity and reasoning ability of the generated responses.
+4. To identify hallucinations and unsupported claims in AI-generated content.
+5. To compare the engineering usefulness of the selected tools.
+6. To identify the strengths and limitations of each tool through experimental observation.
 
-**Prompt 1 – Foundational Concepts**
+## 3. Introduction
 
-> Explain the foundational concepts of Generative AI. Cover what it is, how it differs from discriminative AI, the main model families (GANs, VAEs, diffusion models, autoregressive models), training data, and key terms such as tokens, embeddings and prompts. Use simple language with one real-world example per concept and a short summary table.
+Generative Artificial Intelligence is a branch of artificial intelligence that can generate new content, such as text, images, audio, video and computer code.
 
-**Prompt 2 – Architectures**
+Large Language Models (LLMs) are widely used Generative AI systems that can understand and generate human language. Different AI tools may use different model architectures, training methods, datasets and response-generation techniques.
 
-> Explain Generative AI architectures with a focus on transformers. Describe self-attention, multi-head attention, positional encoding, encoder-only vs decoder-only vs encoder-decoder designs, and briefly compare transformers with RNNs, GANs, VAEs and diffusion models. Include a simple block-level diagram description.
+As a result, the same prompt may produce different answers in terms of accuracy, completeness, creativity, reasoning and practical usefulness.
 
-**Prompt 3 – Architecture and Applications**
+This experiment compares ChatGPT and Claude by providing them with the same five prompts about Generative AI. Their responses are evaluated using a common set of criteria to identify similarities, differences, strengths and limitations.
 
-> Explain how each major Generative AI architecture (transformer, GAN, VAE, diffusion) maps to real applications in text, image, audio, video, code and healthcare. Present the answer as a table of architecture, typical applications, strengths and limitations.
+The experiment also examines whether the tools can provide technically correct explanations and useful engineering guidance.
 
-**Prompt 4 – Impact of Scaling**
+## 4. Tools Required
 
-> Explain the impact of scaling in Large Language Models. Cover scaling laws (parameters, data, compute), emergent abilities, the Chinchilla compute-optimal idea, cost and energy implications, diminishing returns, and the risks that grow with scale.
+| Tool                    | Purpose                                            |
+| ----------------------- | -------------------------------------------------- |
+| ChatGPT                 | To generate responses to the five prompts          |
+| Claude                  | To generate responses to the same five prompts     |
+| Web browser             | To access the AI tools and verify technical claims |
+| Spreadsheet or notebook | To record observations and calculate scores        |
 
-**Prompt 5 – Building an LLM**
+## 5. Experimental Procedure
 
-> Explain what a Large Language Model is and how it is built, step by step: data collection and cleaning, tokenization, model architecture, pre-training, supervised fine-tuning, RLHF/alignment, evaluation, and deployment. Mention tools and frameworks an engineer would use.
+The experiment is conducted using the following procedure:
 
-### 1.2 Why These Prompts Were Designed This Way
+1. Select ChatGPT and Claude as the two AI tools for comparison.
+2. Open a fresh conversation in each tool.
+3. Record the model used in each tool.
+4. Copy and paste the same five prompts into both tools without changing their wording.
+5. Save the complete responses generated by each tool.
+6. Compare the responses using the same evaluation criteria.
+7. Verify important technical claims using reliable sources.
+8. Assign scores based on the observed performance.
+9. Calculate the average scores and identify the strengths and limitations of each tool.
 
-Each prompt follows the same pattern, which keeps the comparison fair:
+### 5.1 Experimental Controls
 
-| Prompt element | Purpose |
-|----------------|---------|
-| Clear topic | Prevents the tool from choosing a different scope |
-| Listed sub-points | Makes completeness measurable (a missing sub-point is easy to spot) |
-| Audience and tone ("simple language") | Tests whether the tool adapts its explanation level |
-| Required format (table, diagram description) | Tests instruction-following |
-| Engineering request (tools and frameworks) | Tests practical usefulness, not only theory |
+To make the comparison fair, the following conditions are maintained:
+
+| Variable              | Experimental control                                     |
+| --------------------- | -------------------------------------------------------- |
+| Prompt                | Identical wording for both tools                         |
+| Number of prompts     | Five                                                     |
+| Chat context          | Fresh conversation for each prompt                       |
+| Model selection       | Record the actual model used                             |
+| Response settings     | Use comparable settings where available                  |
+| Evaluation criteria   | Same five criteria for both tools                        |
+| Accuracy verification | Use the same reference sources                           |
+| Repeated trials       | Repeat prompts under the same conditions if time permits |
+
+The responses are evaluated based on the same requirements rather than personal preference.
+
+## 6. Prompts Used for the Experiment
+
+The following five prompts are used to generate responses from both AI tools.
+
+### Prompt 1: Foundational Concepts of Generative AI
+
+**Prompt given to ChatGPT and Claude:**
+
+Explain the foundational concepts of Generative AI. Cover the definition of Generative AI, its difference from discriminative AI, the major model families such as GANs, VAEs, diffusion models and autoregressive models, training data, tokens, embeddings and prompts. Explain each concept using simple language and suitable real-world examples. Include the advantages, limitations and applications of Generative AI.
+
+**Purpose:** To evaluate the ability of both tools to explain fundamental concepts accurately and clearly.
+
+### Prompt 2: Generative AI Architectures
+
+**Prompt given to ChatGPT and Claude:**
+
+Explain the major architectures used in Generative AI, focusing on the Transformer architecture. Describe self-attention, multi-head attention, positional encoding, encoder-only, decoder-only and encoder-decoder architectures. Compare Transformers with RNNs, GANs, VAEs and diffusion models. Include a simple block-level architecture diagram description, along with the advantages and limitations of each architecture.
+
+**Purpose:** To evaluate the technical accuracy, reasoning and clarity of the architectural explanations.
+
+### Prompt 3: Generative AI Architectures and Applications
+
+**Prompt given to ChatGPT and Claude:**
+
+Explain the relationship between Generative AI architectures and their applications. Discuss Transformers, GANs, VAEs and diffusion models in relation to text, image, audio, video, code and healthcare applications. Present the information in a table containing the architecture, working principle, applications, advantages and limitations. Include suitable real-world examples and explain why each architecture is appropriate for its applications.
+
+**Purpose:** To evaluate the ability of both tools to connect theoretical concepts with practical applications.
+
+### Prompt 4: Impact of Scaling in Large Language Models
+
+**Prompt given to ChatGPT and Claude:**
+
+Explain the impact of scaling in Large Language Models. Discuss the effects of increasing model parameters, training data and computational resources. Explain scaling laws, emergent abilities, the Chinchilla compute-optimal training concept, diminishing returns, computational costs, energy consumption and risks associated with large models. Use examples and explain the relationship between model size, training data and performance.
+
+**Purpose:** To evaluate the reasoning ability, technical accuracy and completeness of both tools.
+
+### Prompt 5: Large Language Models and How They Are Built
+
+**Prompt given to ChatGPT and Claude:**
+
+Explain what a Large Language Model is and how it is built. Describe the complete development process, including data collection, data cleaning, tokenization, model architecture, pre-training, supervised fine-tuning, alignment, evaluation and deployment. Explain the purpose of each stage, the tools and frameworks used by engineers, and the computational resources required. Include a simple workflow diagram and discuss the limitations of LLM development.
+
+**Purpose:** To evaluate the engineering usefulness, practical knowledge and ability to explain complex processes step by step.
+
+## 7. Evaluation Criteria
+
+The responses generated by ChatGPT and Claude are evaluated using five criteria.
+
+| Criterion                 | Description                                                      |
+| ------------------------- | ---------------------------------------------------------------- |
+| Accuracy                  | Correctness of technical concepts, explanations and examples     |
+| Creativity                | Quality of examples, analogies and presentation                  |
+| Hallucination reliability | Presence of false, fabricated or unsupported claims              |
+| Reasoning                 | Ability to explain relationships, causes, effects and trade-offs |
+| Engineering usefulness    | Practical value of the response for engineering tasks            |
+
+### 7.1 Scoring Scale
+
+A score from 1 to 5 is assigned to each criterion.
+
+| Score | Meaning       |
+| ----- | ------------- |
+| 1     | Very poor     |
+| 2     | Below average |
+| 3     | Satisfactory  |
+| 4     | Good          |
+| 5     | Excellent     |
+
+For hallucination reliability, a higher score indicates fewer verified factual errors and better handling of uncertainty.
+
+The scores are assigned based on the actual outputs and verified observations. Response speed is excluded because live stopwatch measurements were not available.
+
+## 8. Experimental Results and Observations
+
+This section records the comparison between ChatGPT and Claude across the five standardized Generative AI prompts. Technical claims were checked against peer-reviewed foundational literature, including Vaswani et al. (2017), Kaplan et al. (2020) and Hoffmann et al. (2022).
+
+### 8.1 Prompt-wise Comparison
+
+| Prompt                                       | ChatGPT Observations                                                                                                                                                                                                                                                                                                                                                                  | Claude Observations                                                                                                                                                                                                                                                                                                           |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Prompt 1: Foundational Concepts**          | Clearly defines Generative AI and contrasts generative and discriminative models in a structured table with intuitive examples. Covers GANs, VAEs, diffusion and autoregressive models, including their strengths and limitations. Explains training data, tokens, embeddings, prompts, parameters and inference, and discusses advantages, limitations and high-impact verification. | Accurately defines Generative AI and contrasts data distributions (p(x)) or (p(x\|y)) with discriminative (p(y\|x)), using spam-filter and email-writer examples. Covers all four model families, explains training data, tokens, embeddings and prompts, and summarizes advantages, limitations and real-world applications. |
+| **Prompt 2: Generative AI Architectures**    | Explains Transformer parallelism, self-attention (Q, K, V), multi-head attention and positional encoding. Covers encoder-only, decoder-only and encoder-decoder variants with BERT, GPT and T5 examples. Includes a comparison table of RNNs, GANs, VAEs and diffusion models, plus a text flow diagram.                                                                              | Explains parallel sequence processing, self-attention, multi-head attention and positional encoding, including sinusoidal, learned and rotary methods. Covers encoder-only, decoder-only and encoder-decoder variants, with a block-level diagram and a structured strengths-and-limitations comparison.                      |
+| **Prompt 3: Architectures and Applications** | Presents a five-column architecture comparison covering working principle, applications, strengths and limitations. Includes a domain-mapping table for text, image, audio, video, code and healthcare, explains why architectures suit each modality, and stresses clinical validation in healthcare.                                                                                | Presents the requested architecture comparison, covering Transformers, GANs, VAEs and diffusion models across text, code, audio, video and healthcare. Explains data-type suitability and emphasizes human review and privacy safeguards for clinical use.                                                                    |
+| **Prompt 4: Scaling in LLMs**                | Examines scaling across parameters, training data and compute. Covers scaling laws, the debate around emergent abilities, Chinchilla’s compute-optimal balance, diminishing returns, costs and key scaling risks.                                                                                                                                                                     | Examines parameters, tokens and compute; cites Kaplan scaling laws and Chinchilla’s compute-optimal training, including approximately 20 tokens per parameter. Notes the debate around emergent abilities, diminishing returns, compute and energy costs, and technical and societal risks.                                   |
+| **Prompt 5: Building LLMs**                  | Defines LLMs using a next-token prediction example and details eight stages from data collection and cleaning through deployment and monitoring. Maps tools to stages, including Python, Pandas, Spark, SentencePiece, PyTorch, JAX, DeepSpeed, Megatron-LM, PEFT, evaluation tools, vLLM and ONNX Runtime. Distinguishes fine-tuning from pre-training from scratch.                 | Defines LLMs and details nine development stages plus monitoring and feedback. Includes a workflow diagram, practical tools such as PyTorch, JAX, Hugging Face, DeepSpeed, Megatron-LM, FSDP, vLLM and TensorRT-LLM, and highlights LoRA/QLoRA fine-tuning for smaller teams.                                                 |
+
+### 8.2 Response Speed Comparison
+
+Response speed was excluded from the evaluation because live stopwatch measurements were not available. No response-time values or speed scores were assigned.
+
+### 8.3 Accuracy and Hallucination Verification
+
+Technical claims in both outputs were checked against established literature: Vaswani et al. (2017), Goodfellow et al. (2014), Kingma and Welling (2013), Ho et al. (2020), Kaplan et al. (2020), and Hoffmann et al. (2022).
+
+| Prompt | Claim Checked                        | ChatGPT Observation                                                                                                                                                                                                                               | Claude Observation                                                                                                                                                                                                                    |
+| ------ | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1      | Definitions and model families       | Definitions and explanations of generative versus discriminative models, GANs, VAEs, diffusion and autoregressive models were verified as accurate. No hallucinations were identified.                                                            | Definitions, all four model families, and tokenization and embedding examples were verified as accurate. No hallucinations were identified.                                                                                           |
+| 2      | Transformer architecture             | Core mechanics and BERT/GPT/T5 mappings agree with Vaswani et al. (2017). The exported PDF text dropped some transpose and subscript symbols in the attention formula and introduced line breaks in the diagram, but the prose remained accurate. | The attention formula and BERT/GPT/T5 mappings agree with Vaswani et al. (2017). A minor radical-rendering artifact appeared in the exported PDF. No hallucinations were identified.                                                  |
+| 3      | Architecture and application mapping | Modality mappings and healthcare validation cautions align with established practice. No fabricated claims were identified.                                                                                                                       | Modality mappings, including ViTs and diffusion backbones, and clinical oversight notes align with established practice. No fabricated claims were identified.                                                                        |
+| 4      | Scaling laws and Chinchilla concept  | Scaling laws, Chinchilla’s data-to-parameter balance, diminishing returns and the emergence debate agree with Kaplan et al. (2020) and Hoffmann et al. (2022). The exported PDF text garbled some power-law equation symbols.                     | Scaling laws and the Chinchilla figures—approximately 20 tokens per parameter and the 70B Chinchilla model trained on about 1.4T tokens outperforming 280B Gopher—agree with the cited literature. No hallucinations were identified. |
+| 5      | LLM development workflow             | The pipeline order and tool recommendations reflect standard engineering practice. No fabricated citations or false technical claims were identified.                                                                                             | The pipeline, framework stack and LoRA/QLoRA adaptation practices reflect standard engineering practice. No fabricated citations or false technical claims were identified.                                                           |
+
+A claim is considered a hallucination only when it is found to be false or unsupported after verification. A difference in wording or explanation is not automatically a hallucination.
+
+## 9. Overall Scoring
+
+Each tool is scored from 1 (Very Poor) to 5 (Excellent) across five evaluation criteria. Both models demonstrated comparable performance in accuracy, creativity, reasoning and engineering usefulness, with equally high hallucination reliability.
+
+| Evaluation Criterion        | ChatGPT (out of 5) | Claude (out of 5) |
+| --------------------------- | -----------------: | ----------------: |
+| Accuracy                    |                  4 |                 4 |
+| Creativity                  |                  4 |                 4 |
+| Hallucination Reliability   |                  5 |                 5 |
+| Reasoning                   |                  4 |                 4 |
+| Engineering Usefulness      |                  4 |                 4 |
+| **Total Score (out of 25)** |             **21** |            **21** |
+
+### 9.1 Calculation of Average Score
+
+[
+\text{Average Score}=\frac{\text{Total Score}}{5}
+]
+
+ChatGPT:
+
+[
+\frac{21}{5}=4.2/5
+]
+
+Claude:
+
+[
+\frac{21}{5}=4.2/5
+]
+
+Both tools achieved the same overall score of **21/25**, with an average score of **4.2/5**.
+
+## 10. Analysis and Discussion
+
+The analysis is performed by comparing the responses of ChatGPT and Claude for each of the five prompts.
+
+### 10.1 Accuracy
+
+Both ChatGPT and Claude delivered technically sound explanations across all five prompts that align with established Generative AI literature. Claude provided more specific quantitative details in Prompt 4, including Chinchilla’s approximate 20 tokens per parameter and the comparison between the 70B Chinchilla model and 280B Gopher. ChatGPT provided broader coverage of foundational terms such as parameters and inference in Prompt 1. Minor symbol corruption in exported equations was a PDF text-conversion issue rather than a conceptual error.
+
+### 10.2 Creativity
+
+Both models used clear, domain-relevant examples rather than decorative language. Examples included contrasting spam classification with text generation, explaining pronoun coreference in self-attention, and demonstrating next-token prediction using “The capital of India is… New Delhi.” ChatGPT organized information through comparison tables and domain breakdowns, while Claude used concise narrative explanations, block diagrams and workflow arrows.
+
+### 10.3 Hallucination
+
+Independent verification found no fabricated citations, fake benchmarks or false technical assertions in either tool’s outputs. Both models treated emergent abilities as an ongoing scientific debate rather than an established law. Both also emphasized that healthcare-related outputs require human clinical validation.
+
+### 10.4 Reasoning
+
+Both tools explained cause-and-effect relationships and engineering trade-offs effectively. They described why self-attention enables parallel computation and long-range context modelling compared with sequential RNNs, why scaling parameters without proportional training data can result in undertrained models, and how iterative denoising in diffusion models trades generation speed for visual quality.
+
+### 10.5 Engineering Usefulness
+
+Both tools provided practical engineering guidance covering data preparation, tokenization, distributed training, alignment, evaluation and serving. ChatGPT provided stage-by-stage tool mappings, including evaluation harnesses, ONNX Runtime and post-deployment monitoring. Claude offered a practical framework stack and highlighted LoRA/QLoRA as parameter-efficient fine-tuning approaches for teams with limited resources.
+
+## 11. Limitations of the Experiment
+
+The experiment has the following limitations:
+
+1. Only two AI tools are compared.
+2. The experiment uses five prompts and does not cover every possible Generative AI task.
+3. AI-generated responses may vary between different trials.
+4. Evaluation of creativity and reasoning involves human judgement.
+5. The results apply only to the models and settings used during the experiment.
+6. Technical claims require independent verification to avoid accepting incorrect AI-generated information.
+7. Response speed was not measured and was therefore excluded from the evaluation.
+
+## 12. Conclusion
+
+This experiment compared ChatGPT and Claude across five identical prompts covering Generative AI foundations, Transformer and non-Transformer architectures, modality applications, scaling laws and end-to-end LLM engineering workflows. Both models demonstrated high factual accuracy, clear causal reasoning and strong practical utility for software and AI engineering.
+
+Using a standardized five-criterion evaluation rubric, both ChatGPT and Claude achieved **21/25**, giving each an average score of **4.2/5**. Both models received 5/5 for hallucination reliability and 4/5 for accuracy, creativity, reasoning and engineering usefulness.
+
+The main differences were in presentation and level of detail. ChatGPT provided detailed comparison tables, domain breakdowns and post-deployment lifecycle information. Claude provided concise block diagrams, explicit Chinchilla scaling benchmarks and practical LoRA/QLoRA adaptation advice.
+
+Response speed was excluded because live stopwatch measurements were not available. Therefore, the experiment concludes that both models performed equally well across the five criteria evaluated. Further experiments with repeated trials and measured response times could provide a broader comparison.
+
+## 13. References
+
+1. Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). *Attention Is All You Need.* Advances in Neural Information Processing Systems (NeurIPS 2017), arXiv:1706.03762.
+2. Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., & Bengio, Y. (2014). *Generative Adversarial Nets.* Advances in Neural Information Processing Systems (NeurIPS 2014).
+3. Kingma, D. P., & Welling, M. (2013). *Auto-Encoding Variational Bayes.* International Conference on Learning Representations (ICLR 2014).
+4. Ho, J., Jain, A., & Abbeel, P. (2020). *Denoising Diffusion Probabilistic Models.* Advances in Neural Information Processing Systems (NeurIPS 2020).
+5. Kaplan, J., McCandlish, S., Henighan, T., Brown, T. B., Chess, B., Child, R., Gray, S., Radford, A., Wu, J., & Amodei, D. (2020). *Scaling Laws for Neural Language Models.* arXiv:2001.08361.
+6. Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., Casas, D. d. L., Hendricks, L. A., Welbl, J., Clark, A., et al. (2022). *Training Compute-Optimal Large Language Models.* Advances in Neural Information Processing Systems (NeurIPS 2022).
 
 ---
 
-## 2. Experimental Procedure
+## Appendix A: Experimental Evidence
 
-1. Use a fresh chat in each tool and submit each prompt without changing its wording.
-2. Save the complete responses for all five prompts.
-3. Score the responses from 1 to 5 using the rubric in Section 4.
-4. Verify technical claims, dates, figures and paper names against reliable sources before recording factual mistakes.
+Attach the following evidence to demonstrate that the experiment was conducted:
 
-**Note:** The Claude responses supplied for this report were generated in one chat session, and timing was not measured. The actual five ChatGPT response transcripts were not supplied with the material used to prepare this report. Therefore, ChatGPT ratings remain indicative, and speed is not ranked.
+- The five prompts used in ChatGPT.
+- The five prompts used in Claude.
+- The complete responses generated by both tools.
+- Screenshots showing the prompts and generated responses.
+- The completed evaluation tables.
+- The sources used to verify technical claims.
 
-### 2.1 Controls to Keep the Test Fair
-
-| Variable | How to control it |
-|----------|-------------------|
-| Chat context | Start a new chat for every prompt where possible |
-| Prompt wording | Copy and paste; never retype |
-| Model mode | Use the default mode in both tools, or the same type of mode (fast vs reasoning) |
-| Network and time of day | Run both tools back to back on the same connection |
-| Randomness | Repeat a prompt twice and note any large differences in the answers |
-
----
-
-## 3. Reference Concepts Used for Checking
-
-Generative AI learns patterns in data and generates new content. Discriminative models classify or distinguish inputs, while generative models create samples. Major families include autoregressive models, GANs, VAEs and diffusion models. Important terms include tokens, embeddings, prompts, training data and hallucination.
-
-Transformers use self-attention to combine information across tokens, multi-head attention to learn different relationships, and positional information to represent token order. Encoder-only models are commonly used for understanding; decoder-only models generate token sequences; encoder-decoder models transform an input into an output.
-
-Applications vary by architecture. Transformers are used in language and code systems; GANs can generate sharp synthetic images; VAEs learn useful latent spaces and support anomaly detection; diffusion models generate high-quality images and are also used in audio and video systems. Modern systems may combine architectures.
-
-Scaling laws describe how model performance changes with parameters, training data and compute. The Chinchilla study highlighted the importance of balancing model size with the amount of training data. Scaling can improve capabilities but also increases compute, energy, privacy, misuse and misinformation risks.
-
-A typical LLM development pipeline includes data collection and cleaning, tokenization, architecture design, pre-training, supervised fine-tuning, alignment, evaluation and deployment. Example tools include Python, PyTorch, JAX, Hugging Face Transformers, PEFT/LoRA, DeepSpeed, Megatron-LM, vLLM and Docker.
-
-### 3.1 Detailed Checking Tables
-
-**Model families (Prompt 1 and 2)**
-
-| Family | Core idea | Typical use | Main weakness |
-|--------|-----------|-------------|---------------|
-| Autoregressive | Predicts the next token step by step | Text and code generation | Slow token-by-token generation |
-| GAN | Generator and discriminator compete | Realistic images | Unstable training, mode collapse |
-| VAE | Encodes to a latent space and decodes | Anomaly detection, latent exploration | Outputs can be blurry |
-| Diffusion | Removes noise step by step | Text-to-image, audio, video | Slow sampling, high compute |
-
-**Transformer designs (Prompt 2)**
-
-| Design | What it does | Examples |
-|--------|--------------|----------|
-| Encoder-only | Reads the full input for understanding | BERT |
-| Decoder-only | Predicts the next token using earlier tokens only | GPT-style models, LLaMA |
-| Encoder-decoder | Encodes input, then decodes an output | T5, translation models |
-
-**Block-level view of one transformer layer**
+**Note:** The final results, scores and observations should be supported by the actual experimental outputs.
 
 ```
-Tokens -> Embeddings + Positional encoding
-   -> [ Multi-head attention -> Add & Norm -> Feed-forward -> Add & Norm ] x N
-   -> Linear layer -> Softmax -> Next-token probabilities
-```
-
-**Scaling summary (Prompt 4)**
-
-| Aspect | Expected content |
-|--------|------------------|
-| Scaling laws | Loss falls predictably with more parameters, data and compute (Kaplan et al., 2020) |
-| Chinchilla | Model size and training tokens should grow together; smaller well-trained models can beat larger under-trained ones (Hoffmann et al., 2022) |
-| Emergent abilities | New skills appear at scale, though researchers debate how sharp the jumps are |
-| Cost and energy | Large accelerator clusters, high electricity and money cost, expensive serving |
-| Diminishing returns | Each gain needs much more compute; high-quality data is finite |
-| Risks | Hallucination, misuse, privacy leakage, bias, concentration of power |
-
-**LLM pipeline (Prompt 5)**
-
-| Stage | Key activity | Example tools |
-|-------|--------------|---------------|
-| Data collection and cleaning | Gather, filter, deduplicate | Python, Spark |
-| Tokenization | Convert text to tokens | SentencePiece, tiktoken |
-| Architecture | Choose layers, heads, context length | PyTorch, JAX |
-| Pre-training | Next-token prediction at scale | DeepSpeed, Megatron-LM |
-| Supervised fine-tuning | Instruction-response training | Hugging Face Transformers, PEFT/LoRA |
-| Alignment | Preference-based tuning | TRL |
-| Evaluation | Benchmarks, red-teaming | lm-evaluation-harness |
-| Deployment | Optimise and serve | vLLM, ONNX Runtime, Docker |
-
-### 3.2 Per-Prompt Evaluation Checklist
-
-Use this checklist on each tool's real answer. Tick an item only if it actually appears in the response.
-
-| Prompt | Must-have items to check |
-|--------|--------------------------|
-| 1 | Definition; generative vs discriminative; four model families; training data; tokens, embeddings, prompts; one example per concept; summary table |
-| 2 | Self-attention; multi-head attention; positional encoding; three designs; comparison with RNN, GAN, VAE, diffusion; block-level diagram description |
-| 3 | Table with architecture, applications, strengths, limitations; coverage of text, image, audio, video, code, healthcare |
-| 4 | Scaling laws; emergent abilities; Chinchilla; cost and energy; diminishing returns; risks |
-| 5 | All eight pipeline stages in order; named tools and frameworks; distinction between pre-training and fine-tuning |
-
----
-
-## 4. Scoring Rubric
-
-- **Accuracy:** Technical correctness and completeness against the reference concepts.
-- **Creativity:** Useful analogies, examples, structure and readability.
-- **Hallucination:** Whether factual claims are unsupported or incorrect; a higher score means fewer errors.
-- **Reasoning:** Logical explanations of causes, effects and trade-offs.
-- **Speed:** Time to first word and total completion time measured under comparable conditions.
-- **Engineering usefulness:** Practical steps, appropriate tools, clear workflows and useful limitations.
-
-### 4.1 Indicative Scores (out of 5)
-
-These scores are provisional. Claude's scores are based on the five responses supplied; ChatGPT's scores are carried forward as indicative values from the original draft because its five actual outputs were not provided. For a fair final result, assess both sets of original responses using the same rubric.
-
-| Criterion | ChatGPT (indicative) | Claude (review of supplied answers) |
-|-----------|:--------------------:|:-----------------------------------:|
-| Accuracy | 4.5 | 4.5 |
-| Creativity | 4.5 | 4.5 |
-| Hallucination (higher = fewer errors) | 4.0 | 4.0 |
-| Reasoning | 4.5 | 4.5 |
-| Engineering usefulness | 4.5 | 4.5 |
-| **Average** | **4.40/5** | **4.40/5** |
-
-The averages exclude speed because no stopwatch readings are available. Equal scores should not be interpreted as proof that the tools performed identically.
-
-### 4.2 Output Style Observation
-
-| Prompt | Claude answer length | Used table? | Gave example? | Mistakes found |
-|--------|----------------------|-------------|---------------|----------------|
-| 1 – Foundations | Medium | Yes | Yes | No obvious major error identified in this review; verify details |
-| 2 – Architectures | Medium | Yes | Yes | No obvious major error identified in this review; verify details |
-| 3 – Applications | Short–medium | Yes | Yes, through applications | No obvious major error identified in this review; verify coverage |
-| 4 – Scaling | Medium | No | Yes, research examples | No obvious major error identified in this review; verify exact claims |
-| 5 – Building an LLM | Medium | Yes | Yes, tools and workflow | No obvious major error identified in this review; verify tool suitability |
-
-The table-use and example observations above are based on the Claude responses supplied. "No obvious major error identified" is not a guarantee of complete factual accuracy. Fill the ChatGPT observations after checking its actual five responses.
-
----
-
-## 5. Criterion-wise Analysis
-
-### 5.1 Accuracy
-
-Claude covered the main concepts in all five answers. It described the main generative model families, transformer attention, model designs, architecture applications, scaling, and the LLM development pipeline. It also qualified the discussion of emergent abilities by noting that researchers debate how sharp these jumps are. This is a useful sign of caution. Specific facts and technical details should still be verified against original papers and documentation.
-
-ChatGPT should be evaluated using the same checklist. Its actual responses were not included in the material supplied for this report, so a direct factual comparison cannot be confirmed.
-
-### 5.2 Creativity and Presentation
-
-Claude used accessible explanations and examples, such as the relationship between "it" and "animal" in a sentence to explain self-attention, and the comparison of a spam filter with an email-writing assistant. It used tables effectively for model families, transformer designs, applications and the LLM pipeline. This made the answers easy to scan.
-
-ChatGPT's creativity should be compared by checking whether it uses similarly relevant examples and follows each requested format.
-
-### 5.3 Hallucination and Reliability
-
-The supplied Claude answers do not show an obvious fabricated paper or clearly suspicious numerical claim, but that does not establish that every claim is correct. Claims about scaling laws, Chinchilla, model training, healthcare uses and named tools should be verified.
-
-No specific ChatGPT hallucination can be identified without its actual answer transcripts. For both tools, the score should reflect verified errors, not confidence or writing style alone.
-
-**Common hallucination types to look for**
-
-| Type | Example to check |
-|------|------------------|
-| Invented reference | A paper title or author that does not exist |
-| Wrong number | Incorrect parameter count, year or cost |
-| Wrong attribution | Crediting a technique to the wrong paper or company |
-| Overconfident claim | Stating a debated idea as settled fact |
-| Outdated information | Describing old tools as the current standard |
-
-### 5.4 Reasoning
-
-Claude generally explains relationships rather than only listing definitions. For example, it links positional information to the need to represent word order, explains the trade-off between model size and training tokens in the Chinchilla discussion, and connects scaling with compute, energy and risk.
-
-A fair ChatGPT comparison should look for the same cause-and-effect reasoning and whether all requested sub-points are covered.
-
-### 5.5 Speed
-
-Claude's timing was not measured, and ChatGPT timing is also unavailable. Therefore, speed cannot be ranked in this experiment. A fair test would use fresh chats, identical prompts, comparable model settings and similar network conditions. No unmeasured timing values are included in this report.
-
-### 5.6 Behavioural Differences
-
-| Aspect | Claude – observed from supplied answers | ChatGPT – what to verify |
-|--------|------------------------------------------|---------------------------|
-| Answer length | Mostly medium-length, structured responses | Record whether responses are short, medium or detailed |
-| Formatting | Uses tables for most comparison-heavy prompts; Prompt 4 uses headings and bullets | Check whether requested tables and diagram description are present |
-| Following instructions | Covers most requested sub-points; Prompt 3 does not explicitly give separate examples for every listed domain under each architecture | Check completeness against each prompt's exact requirements |
-| Uncertainty | Notes debate around emergent abilities and warns that healthcare outputs need professional review | Check whether uncertain claims are appropriately qualified |
-| Follow-up behaviour | Focuses on answering the prompts rather than asking follow-up questions | Record whether it offers relevant next steps or asks clarifying questions |
-
----
-
-## 6. Engineering Usefulness
-
-Claude's fifth response provides a practical, ordered LLM development pipeline and names tools for each stage, including Python and Spark for data work, tokenizers for tokenization, PyTorch or JAX for architecture work, DeepSpeed and Megatron-LM for training, PEFT/LoRA for fine-tuning, and vLLM or Docker for deployment.
-
-Its responses also identify practical limitations such as compute cost, slow diffusion sampling, GAN training instability, hallucination, privacy risks and the need for healthcare review. This makes the content useful as a learning overview, although it is not a complete implementation guide.
-
-For ChatGPT, engineering usefulness should be judged by whether its answers provide a clear pipeline, appropriate tool choices, meaningful trade-offs and actionable follow-up guidance. An additional engineering test would be to ask both tools for a minimal PyTorch self-attention implementation and check whether tensor shapes and causal masking are explained.
-
-### 6.1 Engineering Test: Reference Self-Attention Implementation
-
-To test practical usefulness, give both tools this follow-up prompt:
-
-> Write a minimal PyTorch implementation of a single self-attention head with comments, and explain each tensor shape.
-
-A correct answer should look similar to the reference below, which can be used to check the tools' code:
-
-```python
-import math
-import torch
-import torch.nn as nn
-import torch.nn.functional as F
-
-class SelfAttentionHead(nn.Module):
-    def __init__(self, d_model, d_head, causal=True):
-        super().__init__()
-        self.q = nn.Linear(d_model, d_head, bias=False)
-        self.k = nn.Linear(d_model, d_head, bias=False)
-        self.v = nn.Linear(d_model, d_head, bias=False)
-        self.causal = causal
-
-    def forward(self, x):                      # x: (B, T, d_model)
-        Q, K, V = self.q(x), self.k(x), self.v(x)          # each (B, T, d_head)
-        scores = Q @ K.transpose(-2, -1) / math.sqrt(Q.size(-1))  # (B, T, T)
-        if self.causal:                        # decoder-only: hide future tokens
-            T = x.size(1)
-            mask = torch.tril(torch.ones(T, T, device=x.device)).bool()
-            scores = scores.masked_fill(~mask, float("-inf"))
-        weights = F.softmax(scores, dim=-1)    # (B, T, T), rows sum to 1
-        return weights @ V                     # (B, T, d_head)
-```
-
-**Checklist for judging the tools' code**
-
-| Check | What a good answer does |
-|-------|-------------------------|
-| Runs without errors | Imports, shapes and function calls are valid |
-| Scaling | Divides scores by the square root of the head dimension |
-| Masking | Explains and applies a causal mask for decoder-only models |
-| Shape explanation | States (B, T, d_model) to (B, T, d_head) and (B, T, T) for scores |
-| Comments | Explains why each step is done, not just what it does |
-
----
-
-## 7. Key Findings
-
-1. Using identical prompts gives a more consistent basis for comparing AI tools, but chat context and model settings should also be controlled.
-2. Claude's supplied answers are clearly structured and use tables, examples and practical tools to explain technical topics.
-3. Claude's scaling answer appropriately notes uncertainty around the interpretation of emergent abilities.
-4. Prompt 3 asks for coverage across text, image, audio, video, code and healthcare. Claude's table gives useful examples but does not explicitly map every domain to every architecture.
-5. Speed cannot be compared because no stopwatch readings were recorded.
-6. ChatGPT's actual five responses are needed before making strong claims about which tool is more accurate, creative or useful.
-7. Neither tool should be treated as automatically correct; technical claims should be checked against reliable sources.
-
-### 7.1 Observations on Prompt Design
-
-- Prompts that list sub-points and a required format produce answers that are easier to score, because missing items are obvious.
-- Asking for "simple language with one example per concept" encourages analogies and reduces jargon-heavy answers.
-- A broad request such as Prompt 3 (six domains across four architectures) tends to produce summaries rather than full mappings; splitting it into two prompts would give more complete coverage.
-- Asking for a diagram description is a good test of whether a text-based tool can explain structure clearly without drawing it.
-
----
-
-## 8. Responsible Use of Generative AI
-
-| Issue | Why it matters | Good practice |
-|-------|----------------|---------------|
-| Hallucination | Fluent text can be false | Verify facts and references against original sources |
-| Academic integrity | Copying AI output as your own work can break college rules | Use AI as a learning aid, write in your own words, follow your institution's policy |
-| Bias | Training data can contain stereotypes | Review outputs critically, especially for people-related content |
-| Privacy | Prompts may contain personal or confidential information | Do not paste sensitive data into public tools |
-| Healthcare and safety | Wrong answers can cause harm | Use qualified professionals for medical, legal and safety decisions |
-| Energy use | Training and serving large models consume electricity | Prefer smaller efficient models when they are enough |
-
----
-
-## 9. Limitations
-
-- Only five prompts and two tools are included.
-- Claude's answers were generated in one chat session, so earlier context may have influenced later responses.
-- No timing data was collected.
-- The actual ChatGPT answer transcripts were not supplied for direct output-by-output comparison; its scores remain indicative.
-- Scoring includes human judgement, and a second reviewer could improve consistency.
-- Model versions, settings, network conditions and server load can change results.
-
-### 9.1 Suggestions for Future Work
-
-1. Collect the full ChatGPT and Claude transcripts for all five prompts and score them with the same rubric.
-2. Record stopwatch timings (time to first word and total time) for every prompt.
-3. Repeat each prompt two or three times to measure how much answers vary.
-4. Add Gemini and Perplexity to compare a search-grounded tool on citation quality.
-5. Add a verification column that lists each fact checked and the source used.
-
----
-
-## 10. Conclusion
-
-The supplied Claude responses show clear explanations, useful examples, structured tables and a practical list of tools for building an LLM. They cover the main requested topics and include useful qualifications about uncertainty and responsible use. However, the comparison cannot conclusively establish whether Claude or ChatGPT is better because the actual ChatGPT responses and timing measurements are not included here.
-
-A fair final judgement requires scoring both sets of original responses using the same rubric. Generative AI is a useful learning and engineering aid, but important facts and outputs still require verification.
-
----
-
-## 11. Glossary
-
-| Term | Meaning |
-|------|---------|
-| Token | A small unit of text, such as a word or part of a word |
-| Embedding | A numeric vector representing the meaning of a token |
-| Attention | A mechanism that weighs how relevant each token is to another |
-| Latent space | A compressed internal representation learned by a model |
-| Pre-training | Initial large-scale training on general data |
-| Fine-tuning | Additional training on a narrower or instruction-based dataset |
-| RLHF | Reinforcement learning from human feedback, used to align model behaviour |
-| Hallucination | Fluent but false or unsupported output |
-| Scaling law | A pattern showing how performance changes with parameters, data and compute |
-| Inference | Using a trained model to generate output |
-
----
-
-## 12. References
-
-1. Vaswani et al., "Attention Is All You Need," 2017.
-2. Kaplan et al., "Scaling Laws for Neural Language Models," 2020.
-3. Hoffmann et al., "Training Compute-Optimal Large Language Models" (Chinchilla), 2022.
-4. Goodfellow et al., "Generative Adversarial Nets," 2014.
-5. Kingma and Welling, "Auto-Encoding Variational Bayes," 2013.
-6. Ho et al., "Denoising Diffusion Probabilistic Models," 2020.
-
----
 
 ## Result
 
